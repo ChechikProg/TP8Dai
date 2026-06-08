@@ -1,0 +1,9 @@
+2026-06-08T11:22:39.089Z: error - la sintaxis de entrada no es válida para tipo integer: «dssdsd»
+Stack Trace:
+error: la sintaxis de entrada no es válida para tipo integer: «dssdsd»
+    at C:\Users\devandroid\Downloads\tp08DAI-fixed\tp08DAI-fixed\node_modules\pg\lib\client.js:646:17
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async ProvinceRepository.getByIdAsync (file:///C:/Users/devandroid/Downloads/tp08DAI-fixed/tp08DAI-fixed/src/repositories/province-repository.js:25:22)
+    at async ProvinceService.getByIdAsync (file:///C:/Users/devandroid/Downloads/tp08DAI-fixed/tp08DAI-fixed/src/services/province-service.js:14:22)
+    at async file:///C:/Users/devandroid/Downloads/tp08DAI-fixed/tp08DAI-fixed/src/controllers/province-controller.js:27:18
+
