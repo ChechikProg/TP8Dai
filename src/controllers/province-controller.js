@@ -55,7 +55,7 @@ ProvinceRouter.post('/', async (req, res) => {
 ProvinceRouter.put('/', async (req, res) => {
   try {
     const data = await service.updateAsync(req.body);
-    res.status(StatusCodes.OK).json(data);
+    res.status(StatusCodes.CREATED).json(data);
   } catch (error) {
     if (error instanceof NotFoundError)
       return res.status(StatusCodes.NOT_FOUND).json({ message: error.message });
